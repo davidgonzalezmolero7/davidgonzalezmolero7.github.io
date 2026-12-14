@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David González Molero — Quantum Computing & Physics</title>
+  <meta name="description" content="Portfolio of David González Molero — Physicist and M.Sc. Quantum Computing student at UAM. Quantum simulation, error mitigation, QEC, and quantum optimization." />
+  <meta property="og:title" content="David González Molero — Quantum Computing & Physics" />
+  <meta property="og:description" content="M.Sc. Quantum Computing @ UAM · Physics (UA) · Error Mitigation, Quantum Error Correction, Quantum Simulation & QAOA." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://davidgonzalezmolero7.github.io/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="quantum-bg" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-ket">|ψ⟩</span>
+        <span>David González</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#experience" data-i18n="nav.experience">Research</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero.badge">M.Sc. in Quantum Computing @ UAM · Madrid, Spain</span>
+          </div>
+
+          <h1 class="hero-title">David González Molero</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Physicist & Quantum Computing Researcher — bridging quantum algorithms, error mitigation & correction, and scientific computing.
+          </p>
+
+          <p class="hero-desc" data-i18n="hero.desc">
+            Currently pursuing my M.Sc. in Quantum Computing at Universidad Autónoma de Madrid (UAM), with a B.Sc. in Physics from the University of Alicante. Focused on Hamiltonian simulation on real quantum hardware, stabilizer codes, quantum PDEs, and combinatorial optimization.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Explore Projects</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Get in Touch</a>
+            <a href="https://github.com/davidgonzalezmolero7" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/david-gonz%C3%A1lez-molero-081a1a1a5/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <span class="metric-value">100q</span>
+              <span class="metric-label" data-i18n="hero.m1">IBM Heron r2 & QAOA Scale</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">9.1/10</span>
+              <span class="metric-label" data-i18n="hero.m2">B.Sc. Thesis in QEC (Sobresaliente)</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">UAM · UA</span>
+              <span class="metric-label" data-i18n="hero.m3">M.Sc. Quantum · B.Sc. Physics</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-frame">
+            <div class="avatar-ring"></div>
+            <img
+              src="https://avatars.githubusercontent.com/davidgonzalezmolero7?v=4"
+              alt="David González Molero"
+              class="avatar-img"
+              width="280"
+              height="280"
+            />
+          </div>
+          <div class="hero-terminal">
+            <div class="terminal-bar">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="terminal-title">profile.py</span>
+            </div>
+            <pre><code><span class="kw">researcher</span> = {
+  <span class="str">"focus"</span>: [<span class="str">"QEC"</span>, <span class="str">"Error Mitigation"</span>, <span class="str">"QAOA"</span>, <span class="str">"Quantum PDEs"</span>],
+  <span class="str">"hardware"</span>: [<span class="str">"ibm_kingston"</span>, <span class="str">"ibm_fez"</span>],
+  <span class="str">"stack"</span>: [<span class="str">"Qiskit"</span>, <span class="str">"Stim"</span>, <span class="str">"PennyLane"</span>, <span class="str">"Cirq"</span>],
+  <span class="str">"open_to"</span>: <span class="str">"Research & Industry Roles"</span>
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Research Interests -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 // <span data-i18n="about.tag">Profile</span></span>
+          <h2 class="section-title" data-i18n="about.title">About Me & Research Focus</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-text">
+            <p data-i18n="about.p1">
+              I am a Physics graduate from the <strong>University of Alicante (UA)</strong> currently pursuing a <strong>Master's Degree in Quantum Computing at Universidad Autónoma de Madrid (UAM)</strong>. My profile bridges theoretical and computational physics with hands-on quantum software engineering.
+            </p>
+            <p data-i18n="about.p2">
+              I have worked on noise modeling, stabilizer circuits, and error mitigation on utility-scale IBM Heron r2 processors, as well as experimental materials characterization in high-vacuum environments. I am equally motivated by <strong>predoctoral research</strong> and <strong>applied R&amp;D roles in the quantum industry</strong>.
+            </p>
+          </div>
+
+          <div class="interests-grid">
+            <div class="glass-card interest-card">
+              <div class="interest-icon">⚛️</div>
+              <h3 data-i18n="about.i1t">Error Correction & Mitigation</h3>
+              <p data-i18n="about.i1d">Stabilizer codes, syndrome extraction, density-matrix noise modeling, ZNE &amp; TREX benchmarking.</p>
+            </div>
+            <div class="glass-card interest-card">
+              <div class="interest-icon">📐</div>
+              <h3 data-i18n="about.i2t">Quantum Simulation & PDEs</h3>
+              <p data-i18n="about.i2d">Hamiltonian evolution, Gross–Pitaevskii equation, and Quantum Fourier Analysis for Schrödinger-type PDEs.</p>
+            </div>
+            <div class="glass-card interest-card">
+              <div class="interest-icon">⚡</div>
+              <h3 data-i18n="about.i3t">Quantum Optimization</h3>
+              <p data-i18n="about.i3d">Variational algorithms (QAOA at 100-qubit scale), quantum annealing, and real-world combinatorial problems.</p>
+            </div>
+            <div class="glass-card interest-card">
+              <div class="interest-icon">🔬</div>
+              <h3 data-i18n="about.i4t">Computational & Lab Physics</h3>
+              <p data-i18n="about.i4d">Monte Carlo integration, nonlinear dynamics, and high-vacuum / SEM experimental characterization.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research, Thesis & Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 // <span data-i18n="exp.tag">Research & Experience</span></span>
+          <h2 class="section-title" data-i18n="exp.title">Academic Research, Lab & Hackathons</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item glass-card">
+            <div class="timeline-meta">
+              <span class="timeline-date" data-i18n="exp.tfm.date">2026 – Present</span>
+              <span class="pill pill-cyan" data-i18n="exp.tfm.badge">Master's Thesis (TFM)</span>
+            </div>
+            <h3 data-i18n="exp.tfm.title">Quantum Fourier Analysis for Gross–Pitaevskii & Schrödinger-Type PDEs</h3>
+            <p class="timeline-org">Universidad Autónoma de Madrid (UAM)</p>
+            <p data-i18n="exp.tfm.desc">
+              Applying the Gross–Pitaevskii equation within the framework of <em>Quantum Fourier analysis for multivariate functions and applications to a class of Schrödinger-type partial differential equations</em>. Exploring quantum spectral methods for nonlinear wave dynamics.
+            </p>
+          </article>
+
+          <article class="timeline-item glass-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">2026</span>
+              <span class="pill pill-violet" data-i18n="exp.hack.badge">Hackathon · Track 3 Advanced</span>
+            </div>
+            <h3 data-i18n="exp.hack.title">Qiskit Fall Fest Madrid 2026 — BasQ × IBM Quantum</h3>
+            <p class="timeline-org">Fiabilidad-cuantica · IBM Heron r2 (ibm_kingston, ibm_fez)</p>
+            <p data-i18n="exp.hack.desc">
+              Led the implementation of quantum error mitigation (ZNE and TREX) while collaborating across the full Hamiltonian simulation pipeline for the Transverse-Field Ising Model (Trotter evolution &amp; Kicked Ising up to 100 qubits). Benchmarked hardware outputs against exact and free-fermion classical references to build a reliability traffic-light classifier.
+            </p>
+            <div class="timeline-links">
+              <a href="https://github.com/davidgonzalezmolero7/Fiabilidad-cuantica" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="exp.viewRepo">View Repository →</a>
+            </div>
+          </article>
+
+          <article class="timeline-item glass-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">2026</span>
+              <span class="pill pill-emerald" data-i18n="exp.tfg.badge">B.Sc. Thesis · 9.1/10 (Sobresaliente)</span>
+            </div>
+            <h3 data-i18n="exp.tfg.title">Bachelor's Thesis (TFG) — Quantum Error Correction</h3>
+            <p class="timeline-org" data-i18n="exp.tfg.org">Universidad de Alicante · Advisor: Prof. Joaquín Fernández Rossier</p>
+            <p data-i18n="exp.tfg.desc">
+              Simulated and analyzed bit/phase-flip repetition codes and the 9-qubit Shor code in Qiskit. Designed syndrome detection and extraction circuits, and evaluated code performance via noise modeling, density matrices, and quantum state tomography.
+            </p>
+            <div class="timeline-links">
+              <a href="https://github.com/davidgonzalezmolero7/quantum-computing-projects" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="exp.viewCode">View Code →</a>
+            </div>
+          </article>
+
+          <article class="timeline-item glass-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">2026</span>
+              <span class="pill pill-slate" data-i18n="exp.iuma.badge">Research Internship</span>
+            </div>
+            <h3 data-i18n="exp.iuma.title">Laboratory Research Internship — Nanotube Electronic Contacts</h3>
+            <p class="timeline-org">Instituto Universitario de Materiales de Alicante (IUMA)</p>
+            <p data-i18n="exp.iuma.desc">
+              Investigated electronic contacts between nanotubes in an experimental condensed-matter setting. Operated advanced scientific instrumentation under high-vacuum conditions and performed morphological characterization via Scanning Electron Microscopy (SEM).
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-tag">03 // <span data-i18n="proj.tag">Selected Work</span></span>
+            <h2 class="section-title" data-i18n="proj.title">Featured Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Project categories">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="proj.filterAll">All</button>
+            <button type="button" class="filter-btn" data-filter="quantum" data-i18n="proj.filterQuantum">Quantum Computing</button>
+            <button type="button" class="filter-btn" data-filter="physics" data-i18n="proj.filterPhysics">Computational Physics</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Fiabilidad-cuantica -->
+          <article class="project-card glass-card featured-card" data-category="quantum">
+            <div class="project-top">
+              <span class="pill pill-violet" data-i18n="proj.p1.tag">Flagship · IBM Quantum Hardware</span>
+              <a href="https://github.com/davidgonzalezmolero7/Fiabilidad-cuantica" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub repository">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              </a>
+            </div>
+            <h3 data-i18n="proj.p1.title">Quantum Reliability Traffic Light (Fiabilidad-cuantica)</h3>
+            <p data-i18n="proj.p1.desc">
+              Benchmarked Transverse-Field Ising simulations (Trotter evolution &amp; 25–100 qubit Kicked Ising) on IBM Heron r2 chips (<code>ibm_kingston</code>, <code>ibm_fez</code>). Implemented ZNE and TREX error mitigation and quantified hidden systematic bias vs. classical exact/free-fermion references.
+            </p>
+            <div class="tech-tags">
+              <span>Qiskit</span><span>IBM Heron r2</span><span>ZNE &amp; TREX</span><span>100 Qubits</span><span>Jupyter</span>
+            </div>
+          </article>
+
+          <!-- Project 2: quantum-computing-projects / TFG -->
+          <article class="project-card glass-card" data-category="quantum">
+            <div class="project-top">
+              <span class="pill pill-emerald" data-i18n="proj.p2.tag">B.Sc. Thesis · QEC</span>
+              <a href="https://github.com/davidgonzalezmolero7/quantum-computing-projects" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub repository">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              </a>
+            </div>
+            <h3 data-i18n="proj.p2.title">Quantum Error Correction & Algorithms</h3>
+            <p data-i18n="proj.p2.desc">
+              Implementation of bit/phase-flip repetition codes, the 9-qubit Shor code, syndrome extraction circuits, density-matrix noise modeling, and quantum state tomography in Qiskit.
+            </p>
+            <div class="tech-tags">
+              <span>Qiskit</span><span>QEC</span><span>Shor Code</span><span>Tomography</span><span>Python</span>
+            </div>
+          </article>
+
+          <!-- Project 3: 100-Qubit QAOA Max-Cut -->
+          <article class="project-card glass-card" data-category="quantum">
+            <div class="project-top">
+              <span class="pill pill-cyan" data-i18n="proj.p3.tag">M.Sc. Coursework · Optimization</span>
+            </div>
+            <h3 data-i18n="proj.p3.title">100-Qubit QAOA for Max-Cut & Quantum Circuits</h3>
+            <p data-i18n="proj.p3.desc">
+              Variational quantum optimization script applying QAOA to large-scale 100-qubit Max-Cut graph instances, alongside graduate quantum circuit design and algorithmic labs from the UAM M.Sc. program.
+            </p>
+            <div class="tech-tags">
+              <span>QAOA</span><span>Max-Cut</span><span>100 Qubits</span><span>Qiskit</span><span>Optimization</span>
+            </div>
+          </article>
+
+          <!-- Project 4: Monte Carlo Integration -->
+          <article class="project-card glass-card" data-category="physics">
+            <div class="project-top">
+              <span class="pill pill-slate" data-i18n="proj.p4.tag">Computational Physics</span>
+              <a href="https://github.com/davidgonzalezmolero7/Integracion-por-Monte-Carlo" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub repository">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              </a>
+            </div>
+            <h3 data-i18n="proj.p4.title">Monte Carlo Numerical Integration</h3>
+            <p data-i18n="proj.p4.desc">
+              Stochastic numerical integration methods and convergence analysis developed for computational physics coursework.
+            </p>
+            <div class="tech-tags">
+              <span>Monte Carlo</span><span>Numerical Methods</span><span>Statistics</span>
+            </div>
+          </article>
+
+          <!-- Project 5: Double Pendulum -->
+          <article class="project-card glass-card" data-category="physics">
+            <div class="project-top">
+              <span class="pill pill-slate" data-i18n="proj.p5.tag">Nonlinear Dynamics</span>
+              <a href="https://github.com/davidgonzalezmolero7/Pendulo-Doble" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub repository">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              </a>
+            </div>
+            <h3 data-i18n="proj.p5.title">Double Pendulum & Chaos Simulation</h3>
+            <p data-i18n="proj.p5.desc">
+              Numerical integration of coupled equations of motion for a double pendulum, exploring sensitivity to initial conditions and chaotic trajectories.
+            </p>
+            <div class="tech-tags">
+              <span>Chaos Theory</span><span>ODE Solvers</span><span>Simulation</span>
+            </div>
+          </article>
+
+          <!-- Project 6: Coupled Oscillators & EM Loops -->
+          <article class="project-card glass-card" data-category="physics">
+            <div class="project-top">
+              <span class="pill pill-slate" data-i18n="proj.p6.tag">Classical & EM Physics</span>
+            </div>
+            <h3 data-i18n="proj.p6.title">Coupled Oscillators & Electromagnetic Loops</h3>
+            <p data-i18n="proj.p6.desc">
+              Numerical simulations of normal modes in coupled harmonic spring systems and spatial magnetic field modeling for current loops.
+            </p>
+            <div class="project-multi-links">
+              <a href="https://github.com/davidgonzalezmolero7/Muelles-acoplados" target="_blank" rel="noopener noreferrer" class="text-link">Muelles-acoplados →</a>
+              <a href="https://github.com/davidgonzalezmolero7/EM-Espiras" target="_blank" rel="noopener noreferrer" class="text-link">EM-Espiras →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Courses -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">04 // <span data-i18n="edu.tag">Background</span></span>
+          <h2 class="section-title" data-i18n="edu.title">Education & Specialized Training</h2>
+        </div>
+
+        <div class="edu-grid">
+          <div class="glass-card edu-card">
+            <div class="edu-top">
+              <span class="timeline-date" data-i18n="edu.uam.date">2026 – Present</span>
+              <span class="pill pill-cyan">UAM</span>
+            </div>
+            <h3 data-i18n="edu.uam.title">M.Sc. in Quantum Computing</h3>
+            <p class="timeline-org">Universidad Autónoma de Madrid</p>
+            <p data-i18n="edu.uam.desc">
+              Specialization in quantum software, quantum algorithms, and quantum information theory. Current M.Sc. thesis on Gross–Pitaevskii / Quantum Fourier Analysis for Schrödinger-type PDEs.
+            </p>
+          </div>
+
+          <div class="glass-card edu-card">
+            <div class="edu-top">
+              <span class="timeline-date">2022 – 2026</span>
+              <span class="pill pill-violet">UA</span>
+            </div>
+            <h3 data-i18n="edu.ua.title">B.Sc. in Physics</h3>
+            <p class="timeline-org">Universidad de Alicante</p>
+            <p data-i18n="edu.ua.desc">
+              Focused on computational physics and advanced quantum mechanics. Key grades: Programming (9.8/10), Linear Geometry (9.5/10), Computational Chemistry (9.5/10), Advanced Quantum Physics (8.0/10).
+            </p>
+          </div>
+        </div>
+
+        <div class="courses-grid">
+          <div class="glass-card course-card">
+            <div class="course-meta">
+              <span class="course-provider">Google Quantum AI · Coursera</span>
+              <span class="timeline-date">2026</span>
+            </div>
+            <h4>Hands-on Quantum Error Correction</h4>
+          </div>
+
+          <div class="glass-card course-card">
+            <div class="course-meta">
+              <span class="course-provider">IBM Quantum</span>
+              <span class="timeline-date" data-i18n="edu.inProgress">In Progress</span>
+            </div>
+            <h4>Quantum Computing with Qiskit and Advanced Algorithms</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Languages -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">05 // <span data-i18n="skills.tag">Toolkit</span></span>
+          <h2 class="section-title" data-i18n="skills.title">Technical Stack & Languages</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-group">
+            <h3 data-i18n="skills.g1">Quantum Computing</h3>
+            <div class="skill-chips">
+              <span>Qiskit</span><span>IBM Quantum</span><span>Stim</span><span>Crumble</span><span>PennyLane</span><span>Cirq</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-group">
+            <h3 data-i18n="skills.g2">Programming & Scientific Computing</h3>
+            <div class="skill-chips">
+              <span>Python</span><span>NumPy</span><span>SciPy</span><span>Matplotlib</span><span>MATLAB</span><span>Jupyter</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-group">
+            <h3 data-i18n="skills.g3">Research & Engineering</h3>
+            <div class="skill-chips">
+              <span>LaTeX</span><span>Git &amp; GitHub</span><span>VS Code</span><span>High-Vacuum Lab</span><span>SEM</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-group">
+            <h3 data-i18n="skills.g4">Languages</h3>
+            <ul class="lang-list">
+              <li><strong data-i18n="skills.es">Spanish / Valencian</strong> <span data-i18n="skills.native">Native</span></li>
+              <li><strong data-i18n="skills.en">English</strong> <span data-i18n="skills.b2">Professional Proficiency (B2 Oxford)</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="glass-card contact-card">
+          <span class="section-tag">06 // <span data-i18n="contact.tag">Contact</span></span>
+          <h2 class="section-title" data-i18n="contact.title">Let's Connect</h2>
+          <p class="contact-desc" data-i18n="contact.desc">
+            Open to research collaborations, predoctoral opportunities, and quantum computing / scientific software internships in Madrid or internationally.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:davidgonzalezmolero7@gmail.com" class="btn btn-primary">
+              davidgonzalezmolero7@gmail.com
+            </a>
+            <a href="https://www.linkedin.com/in/david-gonz%C3%A1lez-molero-081a1a1a5/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              LinkedIn
+            </a>
+            <a href="https://github.com/davidgonzalezmolero7" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> David González Molero</span>
+      <span class="footer-note" data-i18n="footer.note">Madrid, Spain · Quantum Computing &amp; Physics</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
